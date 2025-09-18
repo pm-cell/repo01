@@ -1,0 +1,5 @@
+{
+  "name": "Inteligentny Kalkulator Retencji",
+  "description": "Aplikacja, która pomaga właścicielom MŚP obliczyć ukryte koszty rotacji pracowników, pokazując, ile pieniędzy firma traci z powodu odejść i ile może zaoszczędzić dzięki poprawie retencji.",
+  "requestFramePermissions": []
+}
